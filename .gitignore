@@ -1,0 +1,20 @@
+.ipynb_checkpoints
+
+data
+
+__pycache__
+
+
+*.ipynb
+
+src/Untitled Folder
+
+logs
+
+checkpoints
+
+logs
+
+*.pth
+
+src/new
